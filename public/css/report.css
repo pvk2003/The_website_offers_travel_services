@@ -1,0 +1,46 @@
+/* DASHBOARD WRAPPER */
+.dashboard-container {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+.provider-content {
+  padding: 30px 35px !important;
+  margin-left: 260px;
+  width: calc(100% - 260px);
+}
+.report-container {
+  max-width: 1000px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.tabs a {
+  padding: 6px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #0d6efd;
+  border: 1px solid #0d6efd;
+  transition: all 0.2s ease;
+}
+
+.tabs a:hover {
+  background-color: #0d6efd;
+  color: white;
+}
+
+.tabs a.active {
+  background-color: #0d6efd;
+  color: white;
+}
+
+.chart-section {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}

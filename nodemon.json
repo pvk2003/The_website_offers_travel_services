@@ -1,0 +1,15 @@
+{
+  "watch": [
+    "app.js",
+    "config",
+    "controllers",
+    "models",
+    "routes",
+    "middlewares",
+    "views",
+    "utils"
+  ],
+  "ext": "js,json,ejs",
+  "ignore": ["node_modules"],
+  "exec": "node app.js"
+}
